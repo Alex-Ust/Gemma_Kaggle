@@ -1015,3 +1015,14 @@ no effect at all. LB cannot separate them; v34 remains the first final pick, v45
 - v46_warn34pin = v45 + the verbatim-issue block of v40 (`{problem_description}`, `{hints?}` at the end of the
   system prompt); sha256 6f618695. Two flaky25 passes queued behind the full runs.
 - Checked: runs where an edit printed success but the graded patch is empty: 4 of 426 -> not a lever.
+
+## 2026-11-28 19:45 UTC — v45 full sound-71: 27 and 28 (v34 30 and 27, v40 27)
+
+- The 46 non-flaky tasks: 14 solved in every run of v34, v40 and v45, the same 14 tasks. The 30 s timeout and
+  34 calls broke nothing there and gained nothing there.
+- flaky25 part of the full runs: 13 and 14. v45 over five passes [18, 13, 16, 13, 14], mean 14.8 vs v34 14.0:
+  +0.8, SE 1.2. The +1.7 after three passes has shrunk to noise level. Per task (v45 5 passes vs v34 7):
+  rich_3480 5/5 vs 1/7, rich_3777 3/5 vs 0/7, fastapi_9753 3/5 vs 0/7; against: fastapi_14419 0/5 vs 4/7.
+- Duration 313/312 s vs v34 298/311 s; timeouts 16 and 18 vs 15 and 15; empty 18 and 21 vs 17 and 24.
+- Conclusion: v45 is not worse than v34 and not measurably better. Both stay as final picks.
+- The queue driver stalled while the Mac slept (17:29-19:35 UTC); restarted, v46 flaky p1/p2 pushed 19:38 UTC.
