@@ -1026,3 +1026,13 @@ no effect at all. LB cannot separate them; v34 remains the first final pick, v45
 - Duration 313/312 s vs v34 298/311 s; timeouts 16 and 18 vs 15 and 15; empty 18 and 21 vs 17 and 24.
 - Conclusion: v45 is not worse than v34 and not measurably better. Both stay as final picks.
 - The queue driver stalled while the Mac slept (17:29-19:35 UTC); restarted, v46 flaky p1/p2 pushed 19:38 UTC.
+
+## 2026-11-29 20:50 UTC — v45 second draw 0.18; v46 flaky 14 and 17; third v45 draw submitted
+
+- 59050818 (v45, second draw of archive 2c435285): 0.18 (11/58). Draws of v45 so far: 0.17, 0.18.
+- v46_warn34pin on flaky25: [14, 17], mean 15.5 vs v34 14.0 (+1.5, SE 1.7) and v45 14.8 over five passes.
+  Empty patches 4.5 vs 6.8 (v45) / 7.1 (v34). fastapi_14419 2/2 (v45 0/5, v34 4/7): the pinned issue text may undo
+  v45's one loss; rich_3480 2/2. Not distinguishable from v45 on two passes.
+- 20:46 UTC: v45 submitted again (59121920), third draw. v46 has no full-71 run yet, so v45 stays the daily archive.
+- Remaining quota (~13 h, lost at the deadline) goes to v46: full sound-71 (`v46-warn34pin-l4c2`) and flaky p3, p4.
+  Queue log `runs/_queue/sun-2026-11-29.log`.
