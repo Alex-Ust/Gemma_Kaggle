@@ -1036,3 +1036,19 @@ no effect at all. LB cannot separate them; v34 remains the first final pick, v45
 - 20:46 UTC: v45 submitted again (59121920), third draw. v46 has no full-71 run yet, so v45 stays the daily archive.
 - Remaining quota (~13 h, lost at the deadline) goes to v46: full sound-71 (`v46-warn34pin-l4c2`) and flaky p3, p4.
   Queue log `runs/_queue/sun-2026-11-29.log`.
+
+## 2026-11-30 07:50 UTC — v46_warn34pin: flaky25 mean 17.0 over five passes, full sound-71 29/71
+
+- v46 flaky25 passes [14, 17, 20, 19, 15] (the fifth is the flaky part of the full run), mean 17.0.
+  vs v34 14.0 (7 passes): +3.0, SE 1.23, z +2.4. vs v45 14.8 (5 passes): +2.2, SE 1.33, z +1.7.
+  vs v40 14.8 (6 passes). First arm above two standard errors; about ten arms were tried on this set, so the
+  true gain is likely smaller than +3 (selection among arms), but the parts are plausible and additive:
+  timeout 30 s (rich_3480 5/5 vs 1/7), pinned issue (fastapi_9753 3/5 vs 0/7), and fastapi_14419 5/5
+  (v45 0/5, v34 4/7, v40 3/6), rich_4079 3/5 (v34 1/7, v45 0/5).
+- Empty patches 4.0 per pass vs 7.1 (v34), 6.8 (v45), 5.8 (v40).
+- Full sound-71: 29 (v34 30 and 27, v45 27 and 28, v40 27). The 46 non-flaky tasks: the same 14 solved.
+- Duration 323-325 s (v45 313-325 s, v34 298-311 s); projection 10.8 h at concurrency 2 (biased upward); v45 with
+  the same durations finished on the scorer twice.
+- Archive 6f618695 verified equal to the directory and to the bundle inside all five evaluated kernels.
+- Submitting v46 instead of v45 needs the user's word (the daily approval named v45). 59121920 (v45, third draw)
+  still pending at 07:40 UTC.
