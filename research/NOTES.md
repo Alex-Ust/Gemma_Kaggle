@@ -1052,3 +1052,10 @@ no effect at all. LB cannot separate them; v34 remains the first final pick, v45
 - Archive 6f618695 verified equal to the directory and to the bundle inside all five evaluated kernels.
 - Submitting v46 instead of v45 needs the user's word (the daily approval named v45). 59121920 (v45, third draw)
   still pending at 07:40 UTC.
+
+## 2026-12-01 08:00 UTC — v45 third draw 0.13
+
+- 59121920 (v45, archive 2c435285): 0.13 (8/58). Three draws of one archive: 0.17, 0.18, 0.13 (10, 11, 8 of 58) —
+  the LB noise in one line.
+- The 2026-11-30 slot was not used: v46 needs the user's word and none came. Two slots remain (Dec 1, Dec 2).
+- If no word on v46 arrives by 21:00 UTC, v45 goes out under the standing daily approval so the slot is not lost.
