@@ -1059,3 +1059,9 @@ no effect at all. LB cannot separate them; v34 remains the first final pick, v45
   the LB noise in one line.
 - The 2026-11-30 slot was not used: v46 needs the user's word and none came. Two slots remain (Dec 1, Dec 2).
 - If no word on v46 arrives by 21:00 UTC, v45 goes out under the standing daily approval so the slot is not lost.
+
+## 2026-12-01 23:05 UTC — v45 fourth draw submitted (59226005)
+
+No word on v46 by 21:00 UTC, so v45 (archive 2c435285) went out under the standing daily approval. The first
+attempt at 22:03 UTC failed on DNS before upload; one submission is listed. Last slot: 2026-12-02 (deadline
+23:59 UTC). v46 (6f618695) is still the recommended archive for it and still needs the user's word.
